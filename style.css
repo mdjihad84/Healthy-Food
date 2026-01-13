@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+/* Custom font */
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+.font-montserrat {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+}
+main {
+  width: 1440px;
+  margin: 0 auto;
+}
+
+/* Shared style */
+.section-btn {
+  padding: 24px 32px 24px 32px;
+  text-decoration: none;
+  border: none;
+  font-size: 18px;
+  border-radius: 100px;
+  color: white;
+  background-color: #fe3c29;
+}
+
+/* Main style with hero section */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hero-title {
+  font-size: 3.8rem;
+  color: #575757;
+  font-weight: 800;
+}
+#colur-linear {
+  color: #fe4a2e;
+}
+
+.hero-subtitle {
+  font-size: 20px;
+  font-weight: 500;
+  color: #828282;
+  margin: 40px 0 49px;
+  line-height: 160%;
+}
+.hero-images img {
+  width: 650px;
+  height: 788px;
+}
